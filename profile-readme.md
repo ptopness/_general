@@ -44,7 +44,7 @@ Turn any screen recording into an interactive click-through demo. Upload a video
 <tr>
 <td width="300"><a href="https://wordsync.app"><img src="screens/wordsync.png" alt="WordSync" width="280"></a></td>
 <td>
-<h3><a href="https://wordsync.app">WordSync</a> &nbsp; <a href="https://github.com/topness-msft/wordsync"><img src="https://img.shields.io/badge/repo-GitHub-181717?logo=github&logoColor=white" alt="GitHub" height="18"></a></h3>
+<h3><a href="https://wordsync.app">WordSync</a> &nbsp; <a href="https://github.com/ptopness/wordsync"><img src="https://img.shields.io/badge/repo-GitHub-181717?logo=github&logoColor=white" alt="GitHub" height="18"></a></h3>
 <sup>🌐 Live</sup>
 <br><br>
 German language learning via Deutsche Welle's slowly-spoken news — word-by-word audio highlighting with tap-to-translate. Powered by Whisper + DeepL, updated daily, hosted for free.
@@ -66,9 +66,9 @@ AI adoption maturity assessment that guides organizations through a decision-tre
 
 <table>
 <tr>
-<td width="300"><a href="https://github.com/topness-msft/FlightView"><img src="screens/flightradar.png" alt="FlightView" width="280"></a></td>
+<td width="300"><a href="https://github.com/ptopness/FlightView"><img src="screens/flightradar.png" alt="FlightView" width="280"></a></td>
 <td>
-<h3>FlightView &nbsp; <a href="https://github.com/topness-msft/FlightView"><img src="https://img.shields.io/badge/repo-GitHub-181717?logo=github&logoColor=white" alt="GitHub" height="18"></a></h3>
+<h3>FlightView &nbsp; <a href="https://github.com/ptopness/FlightView"><img src="https://img.shields.io/badge/repo-GitHub-181717?logo=github&logoColor=white" alt="GitHub" height="18"></a></h3>
 <br>
 Raspberry Pi kiosk app tracking aircraft overhead via OpenSky Network. Two themes — vintage Solari split-flap board and modern Heathrow signage — for 7" and 10" touchscreens.
 </td>
@@ -77,9 +77,9 @@ Raspberry Pi kiosk app tracking aircraft overhead via OpenSky Network. Two theme
 
 <table>
 <tr>
-<td width="300"><a href="https://github.com/topness-msft/KilnMonitor"><img src="screens/kilnmonitor.png" alt="KilnMonitor" width="280"></a></td>
+<td width="300"><a href="https://github.com/ptopness/KilnMonitor"><img src="screens/kilnmonitor.png" alt="KilnMonitor" width="280"></a></td>
 <td>
-<h3>KilnMonitor &nbsp; <a href="https://github.com/topness-msft/KilnMonitor"><img src="https://img.shields.io/badge/repo-GitHub-181717?logo=github&logoColor=white" alt="GitHub" height="18"></a></h3>
+<h3>KilnMonitor &nbsp; <a href="https://github.com/ptopness/KilnMonitor"><img src="https://img.shields.io/badge/repo-GitHub-181717?logo=github&logoColor=white" alt="GitHub" height="18"></a></h3>
 <br>
 Companion Pi kiosk dashboard for monitoring ceramic kiln firings in real time. Connects to an L&L kiln's Bartlett Genesis controller via the KilnAid cloud API, with a dynamic ramp chart that auto-zooms to the active temperature range. Shares a screen with FlightView through an intelligent kiosk hub.
 </td>
@@ -88,9 +88,9 @@ Companion Pi kiosk dashboard for monitoring ceramic kiln firings in real time. C
 
 <table>
 <tr>
-<td width="300"><a href="https://github.com/topness-msft/TodoNess"><img src="screens/todoiq.png" alt="TodoIQ" width="280"></a></td>
+<td width="300"><a href="https://github.com/ptopness/TodoNess"><img src="screens/todoiq.png" alt="TodoIQ" width="280"></a></td>
 <td>
-<h3>TodoIQ &nbsp; <a href="https://github.com/topness-msft/TodoNess"><img src="https://img.shields.io/badge/repo-GitHub-181717?logo=github&logoColor=white" alt="GitHub" height="18"></a></h3>
+<h3>TodoIQ &nbsp; <a href="https://github.com/ptopness/TodoNess"><img src="https://img.shields.io/badge/repo-GitHub-181717?logo=github&logoColor=white" alt="GitHub" height="18"></a></h3>
 <br>
 AI-powered task manager that scans Microsoft 365 — Teams, meetings, flagged emails — to surface actionable to-dos. System-tray app with web dashboard, backed by Claude and WorkIQ MCP.
 </td>
